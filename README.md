@@ -40,3 +40,5 @@ Welcome to my GitHub profile! I'm a passionate developer with a keen interest in
     <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=telegram"></code>
   </p>
 </details>
+
+![Codewars](https://github.r2v.ch/codewars?user=xklyptwabe)
