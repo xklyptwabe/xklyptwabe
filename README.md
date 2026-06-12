@@ -41,4 +41,12 @@ Welcome to my GitHub profile! I'm a passionate developer with a keen interest in
   </p>
 </details>
 
-![Codewars](https://github.r2v.ch/codewars?user=xklyptwabe)
+<h2 align="center">🏆 Codewars Progress</h2>
+
+<p align="center">
+  <img src="https://github.r2v.ch/codewars?user=xklyptwabe&top_languages=true&stroke=%23b362ff&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://www.codewars.com/users/xklyptwabe/badges/large" />
+</p>
