@@ -1,0 +1,33 @@
+name: Match the profile to Kyiv time
+
+on:
+  schedule:
+    - cron: '0 6,10,17,21 * * *'
+      timezone: 'Europe/Kyiv'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-scenes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Update both scenes together
+        run: |
+          node .github/scripts/scene.mjs
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          git commit -m "Update Lviv scenes for $(TZ=Europe/Kyiv date +%H:%M)"
+          git push origin HEAD:main

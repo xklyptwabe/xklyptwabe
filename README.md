@@ -1,46 +1,34 @@
-<img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50">[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=209652&background=FF8DEA00&center=true&vCenter=true&width=435&height=30&lines=HI%2C+I'm+Max)](https://git.io/typing-svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/desk-evening.webp">
+  <img width="100%" src="./assets/desk-evening.svg" alt="C++ on a MacBook beside a sleeping ginger cat in Lviv">
+</picture>
 
-Welcome to my GitHub profile! I'm a passionate developer with a keen interest in software development, and continuous learning. Here's a little about me:
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/intro-small.svg">
+  <img width="100%" src="./assets/intro.svg" alt="Maksym Yakymovych — Software Engineer. Building software, solving problems and learning along the way.">
+</picture>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&random=false&width=435&lines=Software+Engineer%F0%9F%8E%93;Front+End+Developer%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB)](https://git.io/typing-svg)
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/tech-small.svg">
+  <img width="100%" src="./assets/tech.svg" alt="Tech stack. Languages: C, C++, TypeScript, Python. Web: HTML, CSS, React. Desktop UI: WinForms and Qt. Python: FastAPI, Django, discord.py and aiogram. TypeScript: Next.js, discord.js and Telegraf. Databases: MongoDB and PostgreSQL. Platforms: Discord and Telegram. Developer tools: Git, GitHub, Docker, CMake, Node.js and npm. AI tools: Codex, Claude and Antigravity.">
+</picture>
 
-<img width="100%" loading="lazy" src="https://github.com/SamirPaulb/SamirPaulb/blob/main/assets/rainbow-superthin.webp" />
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/projects-small.svg">
+  <img width="100%" src="./assets/projects.svg" alt="Featured Projects. Telegram Moderation Bot: Built per-chat moderation controls and an audit log so admins can review decisions. TypeScript, Node.js, grammY, PostgreSQL. Discord Community Bot: Automated role assignments, scheduled quizzes and kept leaderboards up to date. JavaScript, Node.js, discord.js, MongoDB. ArduPilot Flight Metrics: Added log validation and calculated flight distance, speed and peak acceleration. Python, NumPy, pandas, Streamlit. EventHub Broker: Built a TCP broker that stores events before delivery and filters out duplicate IDs. C++17, Linux, TCP, POSIX pipes. Linux Process Manager: Built a CLI to find CPU-intensive processes and adjust their scheduling priorities. C11, Linux, procfs, pthreads.">
+</picture>
 
-<h2><a id="about"></a><img src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="40"> About Me</h2>
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/contact-small.svg">
+  <img width="100%" src="./assets/contact.svg" alt="Get in Touch. Open to new opportunities, collaborations and interesting projects.">
+</picture>
 
-- 💻 I'm a Software Engineer student at Lviv Polytechnic National University
-  
-- 📝 I have knowledge of programming languages ​​such as C, C++, JavaScript and Python
+<p align="center">
+  <a href="mailto:maksumyakumovych@gmail.com"><img width="316" src="./assets/email.svg" alt="maksumyakumovych@gmail.com"></a>
+  <a href="https://t.me/xklyptwabe"><img width="165" src="./assets/telegram.svg" alt="Telegram @xklyptwabe"></a>
+</p>
 
-- ⚡ I have extensive experience in developing bots for Discord and Telegram
-
-- 🌐 Previously worked in website development
-
-&nbsp;
-
-<div align="center">
-  <img width="900" height="200" alt="Mario" src="https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif">
-</div>
-
-<img width="100%" loading="lazy" src="https://github.com/SamirPaulb/SamirPaulb/blob/main/assets/rainbow-superthin.webp" />
-
-<details open>
-  <summary><h2>🛠 Skills and Tools</h2></summary>
-  <p>
-    <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=javascript"></code>
-    <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=typescript"></code>
-    <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=python"></code>
-    <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=c"></code>
-    <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=cpp"></code>
-    <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=html"></code>
-    <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=css3"></code>
-    <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=mongodb"></code>
-    <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=mysql"></code>
-    <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=discord"></code>
-    <code><img width="4%" src="https://skills.syvixor.com/api/icons?perline=15&i=telegram"></code>
-  </p>
-</details>
-
-<h2 align="left">🏆 Codewars Progress</h2>
-
-![Codewars](https://github.r2v.ch/codewars?user=xklyptwabe)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/town-evening.webp">
+  <img width="100%" src="./assets/town-evening.svg" alt="A ginger cat overlooking Lviv and the town hall">
+</picture>
