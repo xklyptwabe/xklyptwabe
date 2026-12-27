@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(max-width: 760px)" srcset="./assets/intro-small.svg">
-  <img width="100%" src="./assets/intro.svg" alt="Maksym Yakymovych — Software Engineer. Building software, solving problems and learning along the way.">
+  <img width="100%" src="./assets/intro.svg" alt="Maksym Yakymovych — Software Engineer. Building software, solving problems and learning along the way">
 </picture>
 
 <picture>
@@ -15,12 +15,12 @@
 
 <picture>
   <source media="(max-width: 760px)" srcset="./assets/projects-small.svg">
-  <img width="100%" src="./assets/projects.svg" alt="Featured Projects. Telegram Moderation Bot: Built per-chat moderation controls and an audit log so admins can review decisions. TypeScript, Node.js, grammY, PostgreSQL. Discord Community Bot: Automated role assignments, scheduled quizzes and kept leaderboards up to date. JavaScript, Node.js, discord.js, MongoDB. ArduPilot Flight Metrics: Added log validation and calculated flight distance, speed and peak acceleration. Python, NumPy, pandas, Streamlit. EventHub Broker: Built a TCP broker that stores events before delivery and filters out duplicate IDs. C++17, Linux, TCP, POSIX pipes. Linux Process Manager: Built a CLI to find CPU-intensive processes and adjust their scheduling priorities. C11, Linux, procfs, pthreads.">
+  <img width="100%" src="./assets/projects.svg" alt="Featured Projects. Telegram Moderation Bot: Built per-chat moderation controls and an audit log so admins can review decisions — TypeScript, Node.js, grammY, PostgreSQL. Discord Community Bot: Automated role assignments, scheduled quizzes and kept leaderboards up to date — JavaScript, Node.js, discord.js, MongoDB. ArduPilot Flight Metrics: Added log validation and calculated flight distance, speed and peak acceleration — Python, NumPy, pandas, Streamlit. EventHub Broker: Built a TCP broker that stores events before delivery and filters out duplicate IDs — C++17, Linux, TCP, POSIX pipes. Linux Process Manager: Built a CLI to find CPU-intensive processes and adjust their scheduling priorities — C11, Linux, procfs, pthreads.">
 </picture>
 
 <picture>
   <source media="(max-width: 760px)" srcset="./assets/contact-small.svg">
-  <img width="100%" src="./assets/contact.svg" alt="Get in Touch. Open to new opportunities, collaborations and interesting projects.">
+  <img width="100%" src="./assets/contact.svg" alt="Get in Touch. Open to new opportunities, collaborations and interesting projects">
 </picture>
 
 <p align="center">
