@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/desk-evening.webp">
-  <img width="100%" src="./assets/desk-evening.svg" alt="C++ on a MacBook beside a sleeping ginger cat in Lviv">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/desk-night.webp">
+  <img width="100%" src="./assets/desk-night.svg" alt="C++ on a MacBook beside a sleeping ginger cat in Lviv">
 </picture>
 
 <picture>
@@ -29,6 +29,6 @@
 </p>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/town-evening.webp">
-  <img width="100%" src="./assets/town-evening.svg" alt="A ginger cat overlooking Lviv and the town hall">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/town-night.webp">
+  <img width="100%" src="./assets/town-night.svg" alt="A ginger cat overlooking Lviv and the town hall">
 </picture>
